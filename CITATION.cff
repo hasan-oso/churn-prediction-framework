@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this project in academic work, please cite it as below."
+title: "Cross-Sector Customer Churn Prediction: A Multi-Stage Data Mining Framework"
+authors:
+  - family-names: "Oso"
+    given-names: "Hasan"
+    affiliation: "Veri Madenciliği (Data Mining) Course"
+version: "1.0.0"
+date-released: "2026-05-20"
+license: MIT
+repository-code: "https://github.com/HasanOso/Veri_Madenciligi_Projesi"
+keywords:
+  - "data mining"
+  - "customer churn"
+  - "K-Means++"
+  - "DBSCAN"
+  - "FP-Growth"
+  - "LOF"
+  - "AdaBoost"
+  - "SMOTE"
+  - "Simpson's Paradox"
+  - "feature enrichment"
+abstract: >
+  A six-stage data mining pipeline for cross-sector customer churn prediction.
+  The framework combines unsupervised techniques (K-Means++ clustering,
+  FP-Growth association rules, LOF anomaly detection) with supervised
+  classification models (Logistic Regression, Decision Tree, Naive Bayes,
+  Random Forest, AdaBoost, SVM) enhanced by SMOTE oversampling. It is applied
+  to both telecom (IBM Telco) and banking (Bank Customer Churn) datasets, and
+  validated through Simpson's Paradox analysis.
